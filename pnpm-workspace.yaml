@@ -1,0 +1,7 @@
+allowBuilds:
+  sharp: true
+  esbuild: true
+  unrs-resolver: false
+permissions:
+  ai:
+    skills: true

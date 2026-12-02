@@ -1,0 +1,9 @@
+# Optional local hooks: `pnpm dlx lefthook install` (needs gitleaks: `brew install gitleaks`)
+pre-commit:
+  parallel: true
+  commands:
+    gitleaks:
+      run: gitleaks git --staged --redact --no-banner
+    biome:
+      glob: "*.{ts,tsx,json}"
+      run: pnpm biome check --no-errors-on-unmatched {staged_files}

@@ -1,0 +1,7 @@
+# Merge into ~/.hermes/config.yaml
+mcp_servers:
+  jot:
+    url: https://jot.example.com/api/mcp
+    headers:
+      Authorization: "Bearer ${JOT_API_KEY}"
+    timeout: 120
