@@ -3,6 +3,7 @@
 import { ArrowLeftRight, LayoutDashboard, PiggyBank, ReceiptText, Settings } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { Brand } from "@/components/brand";
 import { useI18n } from "@/components/i18n-provider";
 import {
   Sidebar,
@@ -39,7 +40,11 @@ export function AppSidebar({
 
   return (
     <Sidebar collapsible="icon" variant="inset">
-      <SidebarHeader className="h-2 p-0" />
+      <SidebarHeader>
+        <Link href="/" className="px-1 py-1.5" onClick={() => setOpenMobile(false)}>
+          <Brand className="group-data-[collapsible=icon]:[&>span]:hidden" />
+        </Link>
+      </SidebarHeader>
       <SidebarContent>
         <SidebarGroup>
           <SidebarGroupContent>

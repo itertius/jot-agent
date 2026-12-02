@@ -1,8 +1,13 @@
+"use client";
+
 import Link from "next/link";
 import { Brand } from "@/components/brand";
+import { useSidebar } from "@/components/ui/sidebar";
 
-/** jot logo in the top bar (the only place the logo appears inside the app). */
+/** Logo in the top bar: always on mobile, and on desktop only when the sidebar (which has its own logo) is collapsed. */
 export function HeaderBrand() {
+  const { isMobile, state } = useSidebar();
+  if (!isMobile && state === "expanded") return null;
   return (
     <Link
       href="/"
