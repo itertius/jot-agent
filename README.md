@@ -1,4 +1,6 @@
-# jot
+<p align="center"><img src="docs/logo.svg" width="96" height="96" alt="jot logo"></p>
+
+<h1 align="center">jot</h1>
 
 **Income & expenses, logged from a slip.** Send a photo of a bank transfer slip and jot reads it,
 records the transaction, and keeps your budgets and reports up to date. An MCP server lets AI agents
