@@ -2,6 +2,7 @@ import { and, count, eq } from "drizzle-orm";
 import { AppSidebar } from "@/components/app-sidebar";
 import { HeaderBrand } from "@/components/header-brand";
 import { I18nProvider, PrefsProvider } from "@/components/i18n-provider";
+import { LiveSync } from "@/components/live-sync";
 import { LocaleToggle, ThemeToggle } from "@/components/toggles";
 import { Separator } from "@/components/ui/separator";
 import { SidebarInset, SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
@@ -25,6 +26,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   return (
     <I18nProvider locale={locale}>
       <PrefsProvider value={{ currency: settings.currency, timezone: settings.timezone }}>
+        <LiveSync />
         <SidebarProvider>
           <AppSidebar
             user={{
